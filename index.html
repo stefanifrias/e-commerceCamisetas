@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleShirt - Loja de Camisetas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/logo.png" alt="StyleShirt Logo" class="logo-image">
+                </div>
+                <div class="cart-icon" id="cartIcon">
+                    🛒
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <main>
+            <aside class="filters">
+                <h2>Filtros</h2>
+                
+                <div class="filter-section">
+                    <h3 class="filter-title">Tamanho</h3>
+                    <div class="filter-options">
+                        <label class="filter-option">
+                            <input type="checkbox" class="filter-checkbox" data-filter="size" value="P">
+                            <span class="checkmark"></span>
+                            P
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" class="filter-checkbox" data-filter="size" value="M">
+                            <span class="checkmark"></span>
+                            M
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" class="filter-checkbox" data-filter="size" value="G">
+                            <span class="checkmark"></span>
+                            G
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" class="filter-checkbox" data-filter="size" value="GG">
+                            <span class="checkmark"></span>
+                            GG
+                        </label>
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <h3 class="filter-title">Entrega</h3>
+                    <div class="filter-options">
+                        <label class="filter-option">
+                            <input type="checkbox" class="filter-checkbox" data-filter="delivery" value="full">
+                            <span class="checkmark"></span>
+                            Full (2 dias)
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" class="filter-checkbox" data-filter="delivery" value="normal">
+                            <span class="checkmark"></span>
+                            Normal (5-7 dias)
+                        </label>
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <h3 class="filter-title">Marca</h3>
+                    <div class="filter-options">
+                        <label class="filter-option">
+                            <input type="checkbox" class="filter-checkbox" data-filter="brand" value="nike">
+                            <span class="checkmark"></span>
+                            Nike
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" class="filter-checkbox" data-filter="brand" value="adidas">
+                            <span class="checkmark"></span>
+                            Adidas
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" class="filter-checkbox" data-filter="brand" value="puma">
+                            <span class="checkmark"></span>
+                            Puma
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" class="filter-checkbox" data-filter="brand" value="oakley">
+                            <span class="checkmark"></span>
+                            Oakley
+                        </label>
+                    </div>
+                </div>
+
+                <button class="clear-filters" id="clearFilters">Limpar Filtros</button>
+            </aside>
+
+            <section class="products">
+                <h1>Camisetas</h1>
+                <div class="products-grid" id="productsGrid">
+                    <!-- Produtos serão inseridos via JavaScript -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modal do Carrinho -->
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Seu Carrinho</h2>
+                <span class="close" id="closeModal">&times;</span>
+            </div>
+            <div class="modal-body" id="cartItems">
+                <!-- Itens do carrinho serão inseridos aqui -->
+            </div>
+            <div class="modal-footer">
+                <div class="cart-total">
+                    Total: R$ <span id="cartTotal">0.00</span>
+                </div>
+                <button class="checkout-btn" id="checkoutBtn">Finalizar Compra</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
